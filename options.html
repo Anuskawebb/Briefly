@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefly Extension Options</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+        h1 {
+            margin-top: 0;
+            color: #333;
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-weight: 500;
+        }
+        input[type="text"], button {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        button {
+            background: #4285f4;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            margin-top: 10px;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background: #3367d6;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 10px;
+            border-radius: 4px;
+            text-align: center;
+            display: none;
+            margin-top: 15px;
+        }
+        .help-text {
+            font-size: 14px;
+            color: #666;
+            margin-top: 15px;
+            line-height: 1.4;
+        }
+        .help-text a {
+            color: #4285f4;
+            text-decoration: none;
+        }
+        .help-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Briefly Options</h1>
+        <div class="form-group">
+            <label for="api-key">Gemini API Key:</label>
+            <input type="text" id="api-key" placeholder="Enter your Gemini API key" />
+        </div>
+        <button id="save-button">Save API Key</button>
+        <div id="success-message" class="success">API Key saved successfully!</div>
+
+        <div class="help-text">
+            <strong>How to get an API key:</strong>
+            <ol>
+                <li>Go to <a href="https://aistudio.google.com/" target="_blank">Google AI Studio</a></li>
+                <li>Create a new project or select an existing one</li>
+                <li>Navigate to "API keys" section</li>
+                <li>Create a new API key</li>
+                <li>Copy the key and paste it above</li>
+            </ol>
+        </div>
+    </div>
+    <script src="options.js"></script>
+</body>
+</html>
